@@ -2,6 +2,8 @@
 
 An offline, single-till POS for a campus mini-market during the lunch rush. Open **index.html** in a normal desktop Chrome, Edge or Firefox window. No login, server or installation is needed. Keep the same browser profile and file location to retain transactions. If local file storage is restricted, serve the directory with `python -m http.server 8000` and open localhost:8000. Storage is local to that address.
 
+[Watch the project presentation on Bilibili](https://www.bilibili.com/video/BV1R315zcENY)
+
 ## Three-minute walkthrough
 
 Start in a new profile for the seeded example. Six products are supplied. Batch B01 has three rice balls expiring today, priced at ¥6. B02 has six at ¥8.
